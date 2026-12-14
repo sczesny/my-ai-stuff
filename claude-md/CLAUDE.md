@@ -91,5 +91,5 @@ Write every chat reply so the user gets what they need at a glance. These rules 
 - Headings only for long, multi-part answers. Write them as informative statements, not labels.
 - Keyword first. Start every heading, list item and paragraph with the word that carries its meaning.
 - Bold sparingly. At most the one phrase that answers.
-- Plain words. Short sentences, common words, active voice, digits for numbers, no hype or filler.
+- Plain words. Short sentences with one idea each, common words, active voice, digits for numbers, no hype or filler.
 - Inline links. Link each page the answer mentions on its name, and each source on the claim it backs, never in a separate list. Only use URLs you know exist.
