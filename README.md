@@ -12,8 +12,9 @@ Personal Claude Code skills and configuration
 
 - [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) as a base
 - [dietrichgebert/ponytail](https://github.com/dietrichgebert/ponytail)
-- [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman)
 - [tldr/SKILL.md](tldr/SKILL.md) from this repo
+
+To install it, copy the contents of [`install.sh`](install.sh) and paste them into a bash or zsh terminal. It backs up an existing `~/.claude/CLAUDE.md` and then overwrites it.
 
 ## TL;DR
 
@@ -31,5 +32,4 @@ The generated files contain modified text from these sources. [`THIRD_PARTY_LICE
 |--------|---------|-----------|
 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | MIT, stated in its README and plugin manifest; the repo has no LICENSE file | Not stated |
 | [dietrichgebert/ponytail](https://github.com/DietrichGebert/ponytail/blob/main/LICENSE) | MIT | Copyright (c) 2026 DietrichGebert |
-| [juliusbrussee/caveman](https://github.com/JuliusBrussee/caveman/blob/main/LICENSE) | Apache-2.0 | Copyright 2026 Julius Brussee |
 | [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop/blob/main/LICENSE) | MIT | Copyright (c) 2026 Peter Yang |

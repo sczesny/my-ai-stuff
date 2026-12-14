@@ -6,7 +6,6 @@ source helper.sh
 
 fetch multica-ai/andrej-karpathy-skills main CLAUDE.md andrej-karpathy-skills.md
 fetch dietrichgebert/ponytail main skills/ponytail/SKILL.md ponytail-skill.md
-fetch juliusbrussee/caveman main skills/caveman/SKILL.md caveman-skill.md
 
 {
 
@@ -35,19 +34,6 @@ fetch juliusbrussee/caveman main skills/caveman/SKILL.md caveman-skill.md
         edit 's/Deletion beats addition\./Deletion beats addition within your own change./' |
         edit 's/^Never cut:/Skip error handling for impossible scenarios. &/'
     copy "## Levels"
-
-    from caveman-skill
-    intro "# caveman" |
-        edit '1s/caveman/Caveman/'
-    copy "## Persistence" |
-        edit '/^`\/caveman ultra`/d'
-    ignore "## Why"
-    copy "## Rules" |
-        edit 's/^No greeting, hedging, pleasantries, recap, or closer\./& Exception: the ponytail closing line./'
-    copy "## When to break the rules" |
-        edit 's/ `\/caveman-compress` exempt\.//'
-    copy "## Pre-send check" |
-        edit 's/^2\. Last sentence recaps or offers help? Delete\./& Keep the ponytail closing line (skipped, risks)./'
 
     from ../../tldr/SKILL
     copy "# Too long; didn't read" |
