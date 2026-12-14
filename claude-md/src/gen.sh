@@ -27,13 +27,13 @@ fetch dietrichgebert/ponytail main skills/ponytail/SKILL.md ponytail-skill.md
 
     from ponytail-skill
     intro "# Ponytail" |
-        edit 's#`/ponytail lite|full|ultra`#say "ponytail lite", "ponytail full" or "ponytail ultra"#' |
+        edit 's/^Active for the whole session until .*/Active for the whole session until the user says otherwise./' |
         edit 's/End your reply with/End a reply that changes code with/'
     copy "## Before you write"
     copy "## The smallest complete change" |
         edit 's/Deletion beats addition\./Deletion beats addition within your own change./' |
         edit 's/^Never cut:/Skip error handling for impossible scenarios. &/'
-    copy "## Levels"
+    ignore "## Levels"
 
     from ../../tldr/SKILL
     copy "# Too long; didn't read" |
